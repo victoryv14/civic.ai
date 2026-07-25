@@ -1,10 +1,10 @@
-# 🏙️ SmartCivic – AI-Powered Civic Issue Resolution Platform
+# 🏙️ SmartCivic – Intelligent Civic Issue Resolution Platform
 
 <div align="center">
 
 # SmartCivic 🏙️
 
-**An Intelligent AI Middleware for Smarter Civic Complaint Management**
+**An Intelligent Automation Platform for Smarter Civic Complaint Management**
 
 [![React](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/Code-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -12,25 +12,9 @@
 [![Supabase](https://img.shields.io/badge/Backend-Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
 [![Vercel](https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com)
 
-**SmartCivic is an AI-powered municipal middleware platform that eliminates duplicate civic complaints, automatically classifies issues, intelligently routes them to the correct department, and prioritizes them based on urgency—making grievance redressal faster and more efficient.**
+**SmartCivic is an intelligent municipal automation platform that eliminates duplicate civic complaints, automatically classifies issues, routes them to the correct department, and prioritizes them based on urgency—making grievance redressal faster, smarter, and more efficient.**
 
 </div>
-
----
-
-# 📖 Table of Contents
-
-- [Problem Statement](#-problem-statement)
-- [Our Solution](#-our-solution)
-- [How It Works](#-how-it-works)
-- [Key Features](#-key-features)
-- [Technology Stack](#-technology-stack)
-- [Project Structure](#-project-structure)
-- [Installation](#-installation)
-- [Environment Variables](#-environment-variables)
-- [Running the Project](#-running-the-project)
-- [Future Enhancements](#-future-enhancements)
-- [Team](#-team)
 
 ---
 
@@ -44,11 +28,11 @@ Municipal corporations receive thousands of citizen complaints every day. A majo
 - 🗑️ Garbage accumulation
 - 🌳 Fallen trees
 
-Current systems create **new tickets for every complaint**, forcing officials to manually:
+Current systems create **a new ticket for every complaint**, forcing officials to manually:
 
-- Identify duplicate reports
-- Verify locations
-- Determine the responsible department
+- Verify duplicate reports
+- Identify the responsible department
+- Review complaint authenticity
 - Assign priorities
 
 This results in:
@@ -60,62 +44,96 @@ This results in:
 
 ---
 
+# 🔑 Demo Credentials
+
+> **Note:** For the purposes of this hackathon demonstration, new user registration has been temporarily disabled. Please use the demo accounts below.
+
+## 👨‍💼 Admin Login
+
+| Email | Password |
+|--------|----------|
+| `abhi@civic.ai` | `demo123` |
+
+### Admin Features
+
+- View all complaints
+- Manage complaint statuses
+- Monitor department-wise issues
+- Access the administrative dashboard
+
+---
+
+## 👤 Citizen Login
+
+| Email | Password |
+|--------|----------|
+| `demo@gmail.com` | `demo123` |
+
+### Citizen Features
+
+- Submit civic complaints
+- Track complaint status
+- View complaint history
+- Monitor issue progress
+
+---
+
 # 💡 Our Solution
 
-**SmartCivic** acts as an intelligent AI layer between citizens and municipal departments.
+**SmartCivic** acts as an intelligent automation layer between citizens and municipal departments.
 
 Instead of simply creating another ticket, SmartCivic analyzes every complaint before it reaches government officials.
 
-Our platform:
+The platform automatically:
 
 - 🧠 Detects duplicate complaints
-- 📍 Matches issues using location and content
-- 🏢 Routes issues to the correct department
-- ⚡ Prioritizes tickets automatically
-- 📊 Gives authorities cleaner, smarter dashboards
+- 📍 Matches issues using location and complaint details
+- 🏢 Routes issues to the correct municipal department
+- ⚡ Prioritizes complaints based on urgency and impact
+- 📊 Provides authorities with cleaner and smarter workflows
 
-This dramatically reduces manual effort while improving response times.
+This significantly reduces manual effort while improving response time and operational efficiency.
 
 ---
 
 # ⚙️ How It Works
 
-### Step 1 — Citizen Reports an Issue
+### 1️⃣ Citizen Reports an Issue
 
 A citizen submits:
 
-- Description
+- Complaint description
 - Photo (optional)
 - Location
 
 ↓
 
-### Step 2 — AI Analysis
+### 2️⃣ Intelligent Analysis
 
 SmartCivic analyzes:
 
-- Text description
-- Geographic coordinates
+- Complaint description
+- Geographic location
 - Existing active complaints
 
 ↓
 
-### Step 3 — Duplicate Detection
+### 3️⃣ Duplicate Detection
 
 If the issue already exists:
 
-- Citizen is linked to the existing ticket
-- No duplicate ticket is created
+- The citizen is linked to the existing complaint.
+- No duplicate ticket is created.
 
 Otherwise:
 
-- A brand-new ticket is generated
+- A new complaint ticket is generated.
 
 ↓
 
-### Step 4 — Intelligent Classification
+### 4️⃣ Automatic Classification
 
-The complaint is automatically categorized into departments such as:
+The complaint is categorized into the appropriate department, such as:
 
 - Roads & Infrastructure
 - Water Works
@@ -125,45 +143,45 @@ The complaint is automatically categorized into departments such as:
 
 ↓
 
-### Step 5 — Smart Prioritization
+### 5️⃣ Smart Prioritization
 
-Priority is calculated using factors like:
+Complaints are prioritized using factors like:
 
-- Number of citizen reports
 - Severity
+- Number of citizen reports
 - Public impact
 - Urgency
 
 ↓
 
-### Step 6 — Municipal Dashboard
+### 6️⃣ Municipal Dashboard
 
-Authorities receive:
+Officials receive:
 
-- Clean ticket list
-- No duplicate reports
-- Prioritized issues
+- Organized complaints
+- No duplicate tickets
 - Department-wise segregation
+- Priority-based workflow
 
 ---
 
 # ✨ Key Features
 
-### 🤖 AI-Based Duplicate Detection
+### 🧠 Duplicate Complaint Detection
 
-Prevents creation of duplicate civic complaints.
+Automatically detects and prevents duplicate complaint tickets.
 
 ---
 
 ### 📍 Location-Based Matching
 
-Uses geographical coordinates to identify complaints referring to the same issue.
+Matches complaints referring to the same issue using geographic coordinates.
 
 ---
 
 ### 🏢 Automatic Department Routing
 
-Routes complaints to the correct municipal department instantly.
+Instantly routes complaints to the correct municipal department.
 
 ---
 
@@ -178,15 +196,15 @@ Ranks complaints using:
 
 ---
 
-### 📊 Cleaner Municipal Workflow
+### 📊 Streamlined Municipal Workflow
 
-Reduces manual verification work for officials.
+Reduces manual verification and improves operational efficiency.
 
 ---
 
 ### 🚀 Scalable Architecture
 
-Designed to integrate as middleware with existing government grievance portals.
+Designed to integrate seamlessly with existing government grievance portals as an automation layer.
 
 ---
 
@@ -205,7 +223,7 @@ Designed to integrate as middleware with existing government grievance portals.
 
 - Supabase
 
-### Supabase Services Used
+### Supabase Services
 
 - PostgreSQL Database
 - Authentication
@@ -220,7 +238,7 @@ Designed to integrate as middleware with existing government grievance portals.
 
 # 📂 Project Structure
 
-```
+```text
 SmartCivic/
 │
 ├── public/
@@ -245,7 +263,7 @@ SmartCivic/
 
 # 💻 Installation
 
-## 1. Clone the Repository
+## Clone the Repository
 
 ```bash
 git clone https://github.com/abhivarun1/civic.ai.git
@@ -253,7 +271,7 @@ git clone https://github.com/abhivarun1/civic.ai.git
 
 ---
 
-## 2. Navigate into the Project
+## Navigate into the Project
 
 ```bash
 cd civic.ai
@@ -261,7 +279,7 @@ cd civic.ai
 
 ---
 
-## 3. Install Dependencies
+## Install Dependencies
 
 ```bash
 npm install
@@ -271,17 +289,10 @@ npm install
 
 # 🔑 Environment Variables
 
-Create a file named:
-
-```
-.env
-```
-
-Add the following variables:
+Create a file named `.env` in the project root and add:
 
 ```env
 VITE_SUPABASE_URL=https://your-project-id.supabase.co
-
 VITE_SUPABASE_ANON_KEY=your-supabase-anon-key
 ```
 
@@ -291,7 +302,7 @@ You can obtain these values from:
 
 ---
 
-# 🚀 Running the Project
+# ▶️ Running the Project
 
 Start the development server:
 
@@ -301,7 +312,7 @@ npm run dev
 
 The application will be available at:
 
-```
+```text
 http://localhost:5173
 ```
 
@@ -311,7 +322,7 @@ http://localhost:5173
 
 The project is deployed using **Vercel**.
 
-To deploy:
+To build the project:
 
 ```bash
 npm run build
@@ -321,43 +332,27 @@ Then connect the repository to Vercel for automatic deployments.
 
 ---
 
-# 🚀 Future Enhancements
+# 🔮 Future Enhancements
 
-- 🔍 AI-based image similarity detection
-- 🤖 Large Language Model powered complaint summarization
-- 📱 Citizen mobile application
-- 📊 Real-time analytics dashboard
-- 📈 Predictive maintenance using historical complaint data
-- 🌐 Multilingual complaint support
-- 🔔 Live status notifications
-- 🛰️ GIS-based city visualization
-- 📷 Automatic issue detection from CCTV and drone feeds
+- Image similarity-based duplicate detection
+- Advanced complaint summarization using Large Language Models
+- Citizen mobile application
+- Real-time analytics dashboard
+- Predictive maintenance using historical complaint data
+- Multilingual complaint support
+- Live complaint status notifications
+- GIS-based city visualization
+- Automatic issue detection using CCTV and drone feeds
 
 ---
 
-# 🎯 Impact
+# 🎯 Expected Impact
 
 SmartCivic aims to:
 
-- ✅ Reduce duplicate complaint tickets
-- ✅ Decrease manual workload for government officials
-- ✅ Improve response time
-- ✅ Increase transparency
-- ✅ Enhance citizen satisfaction
-- ✅ Make municipalities smarter using AI
-
----
-
-# 👥 Team
-
-**Hackathon Project**
-
-Developed with ❤️ to improve civic governance through Artificial Intelligence.
-
----
-
-## ⭐ If you like this project, consider giving it a Star!
-
-```
-⭐ Star this repository if you found it useful!
-```
+- Reduce duplicate complaint tickets
+- Minimize manual workload for government officials
+- Improve complaint resolution time
+- Increase transparency in grievance management
+- Enhance citizen satisfaction
+- Enable smarter municipalities through intelligent automation
