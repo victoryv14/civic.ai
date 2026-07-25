@@ -1,8 +1,6 @@
-# 🏙️ SmartCivic – Intelligent Civic Issue Resolution Platform
+# SmartCivic – 🏙️ Automated Civic Issue Resolution Platform
 
 <div align="center">
-
-# SmartCivic 🏙️
 
 **An Intelligent Automation Platform for Smarter Civic Complaint Management**
 
@@ -28,7 +26,7 @@ Municipal corporations receive thousands of citizen complaints every day. A majo
 - 🗑️ Garbage accumulation
 - 🌳 Fallen trees
 
-Current systems create **a new ticket for every complaint**, forcing officials to manually:
+Current systems create **A new ticket for every complaint**, forcing officials to manually:
 
 - Verify duplicate reports
 - Identify the responsible department
