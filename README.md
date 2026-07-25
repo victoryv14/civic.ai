@@ -1,4 +1,4 @@
-# SmartCivic – 🏙️ Automated Civic Issue Resolution Platform
+# CivicSnap – 🏙️ Automated Civic Issue Resolution Platform
 
 <div align="center">
 
@@ -10,7 +10,7 @@
 [![Supabase](https://img.shields.io/badge/Backend-Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
 [![Vercel](https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com)
 
-**SmartCivic is an intelligent municipal automation platform that eliminates duplicate civic complaints, automatically classifies issues, routes them to the correct department, and prioritizes them based on urgency—making grievance redressal faster, smarter, and more efficient.**
+**CivicSnap is an intelligent municipal automation platform that eliminates duplicate civic complaints, automatically classifies issues, routes them to the correct department, and prioritizes them based on urgency—making grievance redressal faster, smarter, and more efficient.**
 
 </div>
 
@@ -78,7 +78,7 @@ This results in:
 
 # 💡 Our Solution
 
-**SmartCivic** acts as an intelligent automation layer between citizens and municipal departments.
+**CivicSnap** acts as an intelligent automation layer between citizens and municipal departments.
 
 Instead of simply creating another ticket, SmartCivic analyzes every complaint before it reaches government officials.
 
@@ -108,7 +108,7 @@ A citizen submits:
 
 ### 2️⃣ Intelligent Analysis
 
-SmartCivic analyzes:
+CivicSnap analyzes:
 
 - Complaint description
 - Geographic location
@@ -152,7 +152,7 @@ Complaints are prioritized using factors like:
 
 ↓
 
-### 6️⃣ Municipal Dashboard
+### 6️⃣ Muncipal Dashboard
 
 Officials receive:
 
@@ -237,7 +237,7 @@ Designed to integrate seamlessly with existing government grievance portals as a
 # 📂 Project Structure
 
 ```text
-SmartCivic/
+CivicSnap/
 │
 ├── public/
 ├── src/
@@ -346,7 +346,7 @@ Then connect the repository to Vercel for automatic deployments.
 
 # 🎯 Expected Impact
 
-SmartCivic aims to:
+CivicSnap aims to:
 
 - Reduce duplicate complaint tickets
 - Minimize manual workload for government officials
